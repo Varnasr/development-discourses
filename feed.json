@@ -481,6 +481,42 @@
       ]
     },
     {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=world-health-statistics-2025",
+      "url": "https://devdiscourses.impactmojo.in/resource/world-health-statistics-2025.html",
+      "external_url": "https://www.who.int/publications/i/item/9789240110496",
+      "title": "World Health Statistics 2025",
+      "content_text": "WHO's annual compilation of health statistics for its Member States, consolidating data on the health-related Sustainable Development Goals and the Triple Billion targets. The 2025 edition reviews healthy life expectancy, premature mortality and persistent inequalities in areas such as immunization coverage.",
+      "authors": [
+        {
+          "name": "World Health Organization"
+        }
+      ],
+      "tags": [
+        "Public Health",
+        "public-health"
+      ]
+    },
+    {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=world-employment-and-social-outlook-trends-2025",
+      "url": "https://devdiscourses.impactmojo.in/resource/world-employment-and-social-outlook-trends-2025.html",
+      "external_url": "https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025",
+      "title": "World Employment and Social Outlook: Trends 2025",
+      "content_text": "The ILO's annual flagship on the state of the global labour market, covering unemployment, the jobs gap, working poverty, informality and labour-income inequality, and the pressures that geopolitical tension, climate change and weak growth place on decent work.",
+      "authors": [
+        {
+          "name": "International Labour Organization"
+        }
+      ],
+      "tags": [
+        "Livelihoods",
+        "climate-change",
+        "employment",
+        "inequality",
+        "livelihoods",
+        "poverty"
+      ]
+    },
+    {
       "id": "https://devdiscourses.impactmojo.in/resource.html?id=world-development-report-2025-standards-for-development",
       "url": "https://devdiscourses.impactmojo.in/resource/world-development-report-2025-standards-for-development.html",
       "external_url": "https://openknowledge.worldbank.org/handle/10986/43949",
@@ -620,6 +656,24 @@
       "tags": [
         "Energy & Just Transition",
         "energy-just-transition"
+      ]
+    },
+    {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=the-state-of-food-security-and-nutrition-in-the-world-2025",
+      "url": "https://devdiscourses.impactmojo.in/resource/the-state-of-food-security-and-nutrition-in-the-world-2025.html",
+      "external_url": "https://www.fao.org/publications/sofi/2025/en/",
+      "title": "The State of Food Security and Nutrition in the World 2025",
+      "content_text": "The 2025 edition of the five-agency UN flagship on global food security and nutrition. It updates the tracking of progress toward ending hunger and all forms of malnutrition (SDG 2) and examines the economic drivers, high food price inflation among them, that keep healthy diets out of reach for billions of people.",
+      "authors": [
+        {
+          "name": "FAO, IFAD, UNICEF, WFP, WHO"
+        }
+      ],
+      "tags": [
+        "Agriculture & Food Systems",
+        "agriculture-food-systems",
+        "food-security",
+        "nutrition"
       ]
     },
     {
@@ -847,77 +901,22 @@
       ]
     },
     {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=progress-on-household-drinking-water-sanitation-and-hygiene-2000-2024-special",
-      "url": "https://devdiscourses.impactmojo.in/resource/progress-on-household-drinking-water-sanitation-and-hygiene-2000-2024-special.html",
-      "external_url": "https://www.who.int/publications/m/item/progress-on-household-drinking-water--sanitation-and-hygiene-2000-2024--special-focus-on-inequalities",
-      "title": "Progress on household drinking-water, sanitation and hygiene 2000-2024: Special focus on inequalities",
-      "content_text": "The 2025 report of the WHO/UNICEF Joint Monitoring Programme. Between 2000 and 2024, 2.2 billion people gained access to safely managed drinking water and 2.8 billion gained safely managed sanitation, but progress has been uneven, and the number of people without safely managed drinking water has increased in urban areas and in low-income countries.",
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+      "url": "https://devdiscourses.impactmojo.in/resource/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025.html",
+      "external_url": "https://www.unwomen.org/en/digital-library/publications/2025/09/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+      "title": "Progress on the Sustainable Development Goals: The Gender Snapshot 2025",
+      "content_text": "The annual UN Women and UN DESA assessment of where the world stands on gender equality across the Sustainable Development Goals. It tracks SDG 5 and the gender dimensions of poverty, education, work, climate and representation, and the pace of change needed to close the gaps by 2030.",
       "authors": [
         {
-          "name": "World Health Organization, UNICEF"
+          "name": "UN Women, UN DESA"
         }
       ],
       "tags": [
-        "WASH",
-        "WASH",
-        "wash"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=nepal-country-economic-memorandum",
-      "url": "https://devdiscourses.impactmojo.in/resource/nepal-country-economic-memorandum.html",
-      "external_url": "https://openknowledge.worldbank.org/handle/10986/42978",
-      "title": "Nepal Country Economic Memorandum",
-      "content_text": "A World Bank report on Nepal's growth opportunities. It analyses growth trends across three periods, policies to increase the economic benefits of migration, the effect of exchange rate dynamics and trade policies on merchandise exports, and the potential of hydropower and digitalization.",
-      "authors": [
-        {
-          "name": "World Bank"
-        }
-      ],
-      "tags": [
-        "Migration & Urbanization",
-        "Nepal",
-        "digital",
-        "migration",
-        "migration-urbanization"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=moving-toward-universal-health-coverage-with-a-national-health-insurance",
-      "url": "https://devdiscourses.impactmojo.in/resource/moving-toward-universal-health-coverage-with-a-national-health-insurance.html",
-      "external_url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0003651",
-      "title": "Moving toward Universal Health Coverage with a National Health Insurance Program: A Scoping Review of Experiences in Eleven Low- and Lower-Middle-Income Countries",
-      "content_text": "Assesses strategies adopted by low- and lower-middle-income countries with a national health insurance scheme to expand UHC, examining variations in progress across eleven countries.",
-      "authors": [
-        {
-          "name": "Katya Galactionova, Elizabeth Kalesha, Abena Asumadu-Sakyi, Fabrizio Tediosi"
-        }
-      ],
-      "tags": [
-        "Public Health",
-        "UHC",
-        "health-insurance",
-        "public-health",
-        "scoping-review"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=methodological-guidelines-on-assessing-household-disability-related-costs-and",
-      "url": "https://devdiscourses.impactmojo.in/resource/methodological-guidelines-on-assessing-household-disability-related-costs-and.html",
-      "external_url": "https://openknowledge.worldbank.org/handle/10986/43800",
-      "title": "Methodological Guidelines on Assessing Household Disability: Related Costs and Their Implication for Participation",
-      "content_text": "Guidelines from the World Bank and UNICEF on how to assess the costs that households face because of disability. They distinguish direct costs, such as assistive products and higher spending on everyday goods and services, from indirect costs, such as reduced education or employment for persons with disabilities and their caregivers.",
-      "authors": [
-        {
-          "name": "World Bank, UNICEF"
-        }
-      ],
-      "tags": [
-        "Disability & Inclusion",
-        "disability",
-        "disability-inclusion",
+        "Gender & Social Inclusion",
         "education",
-        "employment"
+        "gender",
+        "gender-social-inclusion",
+        "poverty"
       ]
     }
   ]

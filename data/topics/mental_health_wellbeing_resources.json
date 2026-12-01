@@ -134,15 +134,16 @@
     "year": 2016,
     "type": "grey_literature",
     "topic": "Mental Health & Wellbeing",
-    "url": "https://www.who.int/publications/i/item/9789241511810",
-    "description": "Return-on-investment analysis showing that scaling up treatment for depression and anxiety yields large economic gains.",
+    "url": "https://www.who.int/news/item/13-04-2016-investing-in-treatment-for-depression-and-anxiety-leads-to-fourfold-return",
+    "description": "A WHO-led return-on-investment study (Chisholm et al., The Lancet Psychiatry, 2016) estimating that every US$1 invested in scaled-up treatment for depression and anxiety returns about US$4 in better health and productivity. It makes the economic case for closing the mental-health treatment gap as a development priority.",
     "id": "the-economic-case-for-investing-in-mental-health",
-    "access_type": "open_access",
+    "access_type": "free_to_read",
     "tags": [
       "mental-health-wellbeing"
     ],
-    "link_status": "broken",
-    "link_checked": "2026-11-21"
+    "link_status": "ok",
+    "link_checked": "2026-12-01",
+    "access_observed": "free_to_read"
   },
   {
     "title": "Comprehensive Mental Health Action Plan 2013-2030",

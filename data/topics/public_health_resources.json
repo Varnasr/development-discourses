@@ -714,5 +714,20 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "World Health Statistics 2025",
+    "authors": "World Health Organization",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Public Health",
+    "url": "https://www.who.int/publications/i/item/9789240110496",
+    "description": "WHO's annual compilation of health statistics for its Member States, consolidating data on the health-related Sustainable Development Goals and the Triple Billion targets. The 2025 edition reviews healthy life expectancy, premature mortality and persistent inequalities in areas such as immunization coverage.",
+    "access_observed": "open_access",
+    "id": "world-health-statistics-2025",
+    "access_type": "open_access",
+    "tags": [
+      "public-health"
+    ]
   }
 ]

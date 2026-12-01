@@ -893,5 +893,38 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "Progress on the Sustainable Development Goals: The Gender Snapshot 2025",
+    "authors": "UN Women, UN DESA",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Gender & Social Inclusion",
+    "url": "https://www.unwomen.org/en/digital-library/publications/2025/09/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+    "description": "The annual UN Women and UN DESA assessment of where the world stands on gender equality across the Sustainable Development Goals. It tracks SDG 5 and the gender dimensions of poverty, education, work, climate and representation, and the pace of change needed to close the gaps by 2030.",
+    "access_observed": "free_to_read",
+    "id": "progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "education",
+      "gender",
+      "gender-social-inclusion",
+      "poverty"
+    ]
+  },
+  {
+    "title": "The State of the World's Children 2024: The Future of Childhood in a Changing World",
+    "authors": "UNICEF",
+    "year": 2024,
+    "type": "grey_literature",
+    "topic": "Gender & Social Inclusion",
+    "url": "https://www.unicef.org/reports/state-of-worlds-children/2024",
+    "description": "UNICEF's flagship report looks ahead to 2050, examining three megatrends, demographic shifts, the climate and environmental crises, and frontier technologies, and presenting three scenarios for how they could shape children's lives, alongside the actions needed now to secure children's rights.",
+    "access_observed": "free_to_read",
+    "id": "the-state-of-the-worlds-children-2024-the-future-of-childhood-in-a-changing",
+    "access_type": "free_to_read",
+    "tags": [
+      "gender-social-inclusion"
+    ]
   }
 ]

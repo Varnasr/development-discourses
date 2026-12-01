@@ -1070,5 +1070,24 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "World Employment and Social Outlook: Trends 2025",
+    "authors": "International Labour Organization",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Livelihoods",
+    "url": "https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025",
+    "description": "The ILO's annual flagship on the state of the global labour market, covering unemployment, the jobs gap, working poverty, informality and labour-income inequality, and the pressures that geopolitical tension, climate change and weak growth place on decent work.",
+    "access_observed": "free_to_read",
+    "id": "world-employment-and-social-outlook-trends-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "climate-change",
+      "employment",
+      "inequality",
+      "livelihoods",
+      "poverty"
+    ]
   }
 ]
