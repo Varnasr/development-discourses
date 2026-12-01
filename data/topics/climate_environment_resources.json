@@ -837,5 +837,20 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "Emissions Gap Report 2025: Off Target",
+    "authors": "UN Environment Programme",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Climate & Environment",
+    "url": "https://www.unep.org/resources/emissions-gap-report-2025",
+    "description": "UNEP's annual accounting of the gap between national climate pledges and the cuts needed to hold warming to 1.5 degrees Celsius. The 2025 edition finds new pledges barely move the needle: full implementation points to about 2.3 to 2.5 degrees of warming and current policies to 2.8 degrees, and emissions must fall 35 to 55 per cent by 2035 to get back on track.",
+    "access_observed": "free_to_read",
+    "id": "emissions-gap-report-2025-off-target",
+    "access_type": "free_to_read",
+    "tags": [
+      "climate-environment"
+    ]
   }
 ]

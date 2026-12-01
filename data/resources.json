@@ -755,6 +755,44 @@
     ]
   },
   {
+    "title": "The State of Food Security and Nutrition in the World 2025",
+    "authors": "FAO, IFAD, UNICEF, WFP, WHO",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fao.org/publications/sofi/2025/en/",
+    "description": "The 2025 edition of the five-agency UN flagship on global food security and nutrition. It updates the tracking of progress toward ending hunger and all forms of malnutrition (SDG 2) and examines the economic drivers, high food price inflation among them, that keep healthy diets out of reach for billions of people.",
+    "access_observed": "open_access",
+    "id": "the-state-of-food-security-and-nutrition-in-the-world-2025",
+    "access_type": "open_access",
+    "tags": [
+      "agriculture-food-systems",
+      "food-security",
+      "nutrition"
+    ],
+    "topics": [
+      "Agriculture & Food Systems"
+    ]
+  },
+  {
+    "title": "Global Report on Food Crises 2025",
+    "authors": "Food Security Information Network (FSIN)",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fsinplatform.org/report/global-report-food-crises-2025/",
+    "description": "The annual multi-agency assessment of acute food insecurity across crisis-affected countries. The 2025 edition records a sixth consecutive annual rise, with hundreds of millions of people in crisis or worse, driven by conflict, economic shocks and climate extremes.",
+    "access_observed": "free_to_read",
+    "id": "global-report-on-food-crises-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "agriculture-food-systems"
+    ],
+    "topics": [
+      "Agriculture & Food Systems"
+    ]
+  },
+  {
     "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
     "authors": "Hans-Otto Pörtner, Debra C. Roberts, Melinda Tignor, Elvira S. Poloczanska, et al. (eds.)",
     "year": 2022,
@@ -1741,6 +1779,24 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21",
+    "topics": [
+      "Climate & Environment"
+    ]
+  },
+  {
+    "title": "Emissions Gap Report 2025: Off Target",
+    "authors": "UN Environment Programme",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Climate & Environment",
+    "url": "https://www.unep.org/resources/emissions-gap-report-2025",
+    "description": "UNEP's annual accounting of the gap between national climate pledges and the cuts needed to hold warming to 1.5 degrees Celsius. The 2025 edition finds new pledges barely move the needle: full implementation points to about 2.3 to 2.5 degrees of warming and current policies to 2.8 degrees, and emissions must fall 35 to 55 per cent by 2035 to get back on track.",
+    "access_observed": "free_to_read",
+    "id": "emissions-gap-report-2025-off-target",
+    "access_type": "free_to_read",
+    "tags": [
+      "climate-environment"
+    ],
     "topics": [
       "Climate & Environment"
     ]
@@ -8011,6 +8067,45 @@
     ]
   },
   {
+    "title": "Progress on the Sustainable Development Goals: The Gender Snapshot 2025",
+    "authors": "UN Women, UN DESA",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Gender & Social Inclusion",
+    "url": "https://www.unwomen.org/en/digital-library/publications/2025/09/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+    "description": "The annual UN Women and UN DESA assessment of where the world stands on gender equality across the Sustainable Development Goals. It tracks SDG 5 and the gender dimensions of poverty, education, work, climate and representation, and the pace of change needed to close the gaps by 2030.",
+    "access_observed": "free_to_read",
+    "id": "progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "education",
+      "gender",
+      "gender-social-inclusion",
+      "poverty"
+    ],
+    "topics": [
+      "Gender & Social Inclusion"
+    ]
+  },
+  {
+    "title": "The State of the World's Children 2024: The Future of Childhood in a Changing World",
+    "authors": "UNICEF",
+    "year": 2024,
+    "type": "grey_literature",
+    "topic": "Gender & Social Inclusion",
+    "url": "https://www.unicef.org/reports/state-of-worlds-children/2024",
+    "description": "UNICEF's flagship report looks ahead to 2050, examining three megatrends, demographic shifts, the climate and environmental crises, and frontier technologies, and presenting three scenarios for how they could shape children's lives, alongside the actions needed now to secure children's rights.",
+    "access_observed": "free_to_read",
+    "id": "the-state-of-the-worlds-children-2024-the-future-of-childhood-in-a-changing",
+    "access_type": "free_to_read",
+    "tags": [
+      "gender-social-inclusion"
+    ],
+    "topics": [
+      "Gender & Social Inclusion"
+    ]
+  },
+  {
     "title": "Sustainable Rural Livelihoods: Practical Concepts for the 21st Century",
     "authors": "Robert Chambers, Gordon R. Conway",
     "year": 1992,
@@ -9152,6 +9247,28 @@
     ]
   },
   {
+    "title": "World Employment and Social Outlook: Trends 2025",
+    "authors": "International Labour Organization",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Livelihoods",
+    "url": "https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025",
+    "description": "The ILO's annual flagship on the state of the global labour market, covering unemployment, the jobs gap, working poverty, informality and labour-income inequality, and the pressures that geopolitical tension, climate change and weak growth place on decent work.",
+    "access_observed": "free_to_read",
+    "id": "world-employment-and-social-outlook-trends-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "climate-change",
+      "employment",
+      "inequality",
+      "livelihoods",
+      "poverty"
+    ],
+    "topics": [
+      "Livelihoods"
+    ]
+  },
+  {
     "title": "Using Randomization in Development Economics Research: A Toolkit",
     "authors": "Esther Duflo, Rachel Glennerster, Michael Kremer",
     "year": 2008,
@@ -10252,15 +10369,16 @@
     "year": 2016,
     "type": "grey_literature",
     "topic": "Mental Health & Wellbeing",
-    "url": "https://www.who.int/publications/i/item/9789241511810",
-    "description": "Return-on-investment analysis showing that scaling up treatment for depression and anxiety yields large economic gains.",
+    "url": "https://www.who.int/news/item/13-04-2016-investing-in-treatment-for-depression-and-anxiety-leads-to-fourfold-return",
+    "description": "A WHO-led return-on-investment study (Chisholm et al., The Lancet Psychiatry, 2016) estimating that every US$1 invested in scaled-up treatment for depression and anxiety returns about US$4 in better health and productivity. It makes the economic case for closing the mental-health treatment gap as a development priority.",
     "id": "the-economic-case-for-investing-in-mental-health",
-    "access_type": "open_access",
+    "access_type": "free_to_read",
     "tags": [
       "mental-health-wellbeing"
     ],
-    "link_status": "broken",
-    "link_checked": "2026-11-21",
+    "link_status": "ok",
+    "link_checked": "2026-12-01",
+    "access_observed": "free_to_read",
     "topics": [
       "Mental Health & Wellbeing"
     ]
@@ -12079,6 +12197,24 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21",
+    "topics": [
+      "Public Health"
+    ]
+  },
+  {
+    "title": "World Health Statistics 2025",
+    "authors": "World Health Organization",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Public Health",
+    "url": "https://www.who.int/publications/i/item/9789240110496",
+    "description": "WHO's annual compilation of health statistics for its Member States, consolidating data on the health-related Sustainable Development Goals and the Triple Billion targets. The 2025 edition reviews healthy life expectancy, premature mortality and persistent inequalities in areas such as immunization coverage.",
+    "access_observed": "open_access",
+    "id": "world-health-statistics-2025",
+    "access_type": "open_access",
+    "tags": [
+      "public-health"
+    ],
     "topics": [
       "Public Health"
     ]

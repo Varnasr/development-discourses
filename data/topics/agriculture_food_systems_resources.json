@@ -642,5 +642,37 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "The State of Food Security and Nutrition in the World 2025",
+    "authors": "FAO, IFAD, UNICEF, WFP, WHO",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fao.org/publications/sofi/2025/en/",
+    "description": "The 2025 edition of the five-agency UN flagship on global food security and nutrition. It updates the tracking of progress toward ending hunger and all forms of malnutrition (SDG 2) and examines the economic drivers, high food price inflation among them, that keep healthy diets out of reach for billions of people.",
+    "access_observed": "open_access",
+    "id": "the-state-of-food-security-and-nutrition-in-the-world-2025",
+    "access_type": "open_access",
+    "tags": [
+      "agriculture-food-systems",
+      "food-security",
+      "nutrition"
+    ]
+  },
+  {
+    "title": "Global Report on Food Crises 2025",
+    "authors": "Food Security Information Network (FSIN)",
+    "year": 2025,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fsinplatform.org/report/global-report-food-crises-2025/",
+    "description": "The annual multi-agency assessment of acute food insecurity across crisis-affected countries. The 2025 edition records a sixth consecutive annual rise, with hundreds of millions of people in crisis or worse, driven by conflict, economic shocks and climate extremes.",
+    "access_observed": "free_to_read",
+    "id": "global-report-on-food-crises-2025",
+    "access_type": "free_to_read",
+    "tags": [
+      "agriculture-food-systems"
+    ]
   }
 ]
