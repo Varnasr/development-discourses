@@ -26,9 +26,18 @@ permissions:
 
 jobs:
   resource-urls:
-    name: The library's own 644 links
+    # The count is in the job name because it is the number a reader of the
+    # Actions page sees first. It was 644 and the library holds 750 addresses
+    # now, which is also why the cap moved: at 8 workers and a 30 second
+    # per-URL timeout the run reached about 377 of 750 in thirty minutes and
+    # was cancelled by the cap on 27, 29 and 30 November. A cancelled job
+    # reports neither pass nor fail, which is the one outcome nobody can act
+    # on. The cap stays well above the run time rather than being removed, and
+    # the worker count stays at 8: fetching harder would turn live publishers
+    # into false blocked results.
+    name: The library's own 750 links
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
 
@@ -58,10 +67,20 @@ jobs:
           # above does have that distinction, which is why it is the one that
           # covers the resources. The 687 pages in resource/ repeat those same
           # links, so they are left out here.
+          #
+          # docs/ is left out for a different reason. It holds the dated records
+          # of what each content refresh repaired, and those are tables whose
+          # second column is the address that was broken. A crawl reads that
+          # column as live links and fails on every one, which is what happened
+          # from the day docs/content-refresh-2026-11.md was merged: ten errors,
+          # all in that one file, every night. A record of what was dead is
+          # history, and history holds dead addresses on purpose. The repaired
+          # addresses in the third column are in data/topics, so the job above
+          # checks them.
           args: >-
             --accept 200,204,301,302,403,429
             --exclude "localhost|127.0.0.1|example.com|twitter.com|x.com|linkedin.com|facebook.com|instagram.com|t.me|wa.me|play.google.com|apps.apple.com"
             --timeout 30 --max-retries 2
-            --exclude-path resource
+            --exclude-path resource --exclude-path docs
             "**/*.html" "**/*.md"
           fail: true

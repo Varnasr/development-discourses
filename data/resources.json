@@ -14532,22 +14532,25 @@
     ]
   },
   {
-    "title": "Social Protection in a Changing Climate: Linking Social Protection and Climate Change Adaptation",
-    "authors": "IDS",
-    "year": 2010,
-    "type": "grey_literature",
+    "title": "Social Protection and Climate Change",
+    "authors": "Christophe Béné",
+    "year": 2011,
+    "type": "paper",
     "topic": "Social Protection",
-    "url": "https://opendocs.ids.ac.uk/articles/report/Social_Protection_and_Climate_Change/26201478",
-    "description": "Explores the potential for linking social protection programs with climate change adaptation strategies, arguing that adaptive social protection can help poor and vulnerable populations manage climate risks through a combination of protective, preventive, and promotive measures.",
-    "id": "social-protection-in-a-changing-climate-linking-social-protection-and-climate",
-    "access_type": "check_access",
+    "url": "https://opendocs.ids.ac.uk/articles/journal_contribution/Social_Protection_and_Climate_Change/26459881",
+    "description": "Introduction to a theme session of the IDS Bulletin on social protection and climate change. It reviews the dimensions of the relationship between the two and introduces the articles in the session. Its message is twofold: social protection has to be climate proofed if it is to stay effective in the long term, and social protection can itself reduce the immediate impact of climate change and strengthen people’s resilience and adaptive capacity to it.",
+    "id": "social-protection-and-climate-change",
+    "access_type": "open_access",
     "tags": [
-      "climate-adaptation",
       "climate-change",
       "social-protection"
     ],
     "link_status": "ok",
-    "link_checked": "2026-11-21",
+    "link_checked": "2026-12-01",
+    "journal": "IDS Bulletin 42(6)",
+    "doi": "10.1111/j.1759-5436.2011.00275.x",
+    "license": "CC BY 4.0",
+    "access_observed": "open_access",
     "topics": [
       "Social Protection"
     ]

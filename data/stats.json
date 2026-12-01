@@ -2,8 +2,8 @@
   "total": 751,
   "by_type": {
     "book": 71,
-    "grey_literature": 378,
-    "paper": 302
+    "grey_literature": 377,
+    "paper": 303
   },
   "by_topic": {
     "Agriculture & Food Systems": 36,
@@ -27,9 +27,9 @@
     "WASH": 38
   },
   "by_access": {
-    "check_access": 245,
+    "check_access": 244,
     "free_to_read": 124,
-    "open_access": 382
+    "open_access": 383
   },
   "topic_count": 19,
   "year_min": 1965,

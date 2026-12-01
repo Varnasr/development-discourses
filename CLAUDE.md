@@ -295,6 +295,66 @@ and the lychee crawl skips `resource/` because `verify_urls.py` covers those lin
   `**/*.md`, which is the site chrome. The 644 links this library exists to
   hold are in `data/topics/*.json` and were outside the crawl entirely.
 
+## Link health was red every night, for two reasons and one real finding
+
+Checked on 1 December 2026. Both jobs in `link-check.yml` had been failing
+since the November refresh, and neither failure was about link rot on the web.
+
+**The pages job failed on a repair log.** All ten of its errors were in one
+file, `docs/content-refresh-2026-11.md`, which records what the refresh fixed
+as a table whose second column is the address that was broken. The crawl read
+that column as live links. A record of what was dead holds dead addresses on
+purpose, so `docs` is excluded now, next to `resource`. The repaired addresses
+in the third column are in `data/topics`, so the other job checks them.
+
+**The resource job was cancelled, not failed.** It carries
+`timeout-minutes: 30`, and the library grew from 644 addresses to 750 in the
+refresh. At eight workers and a 30 second per-URL timeout it reached about 377
+of 750 and was cancelled by its own cap on 27, 29 and 30 November. A cancelled
+job reports neither pass nor fail, which is the one outcome nobody can act on.
+The cap is 90 minutes now and the job name says 750. The worker count stays at
+eight on purpose: fetching harder turns live publishers into false `blocked`.
+
+**The one run that completed was right.** On 28 November it finished and failed
+on `--fail-on-new-broken`, and the new breakage was real. The entry filed as
+"Social Protection in a Changing Climate: Linking Social Protection and Climate
+Change Adaptation", IDS, 2010, pointed at Figshare article **26201478**, and
+`api.figshare.com/v2/articles/26201478` answers `Entity not found:
+ArticleVersion`. That record does not exist and the title matches no
+publication that could be found, so the entry was wrong the day it was written,
+like the WHO ISBN above. It carried `link_status: ok` because the 21 November
+recheck was answered 202, so its page did not flag it either.
+
+The document it was reaching for does exist. Figshare article **26459881**
+answers 200 with a citation of its own: Béné, Christophe (2011), "Social
+Protection and Climate Change", IDS Bulletin 42(6), CC BY 4.0, handle
+20.500.12413/7655, DOI 10.1111/j.1759-5436.2011.00275.x, with the article PDF
+attached. The entry is now that paper, with its own title, author, year, type,
+journal, DOI and licence, and a summary written from its abstract. It is a
+theme-session introduction rather than a report, which is why the type moved
+from grey literature to paper.
+
+**Its `ok` does not rest on a 202.** Both the old address and the new one
+answer 202 with an empty body, because opendocs.ids.ac.uk serves a robot a
+bot-challenge page, and `verify_urls.py` counts any 2xx as `ok`. What the new
+entry rests on is the Figshare API record and the DOI, both of which were
+fetched. That is the difference between this `ok` and the one it replaces, and
+it does not settle the classification question above: whether a 202 from these
+hosts should read as `unknown` is still the owner's to decide.
+
+**The id moved with the title, and that is the design.** The resource page is
+`resource/<id>.html` and the build derives the id from the title, so correcting
+the title renamed the page to `resource/social-protection-and-climate-change.html`
+and the old file was removed. The sitemap, feed and search index are written in
+the same run, so nothing internal points at the old address. An inbound link to
+the old one breaks, which is accepted here because that page described a
+document that does not exist.
+
+The other five broken entries are unchanged and still flagged on their own
+pages: IDRC, UN-Habitat, UNICEF, WHO and the World Bank feature. All five were
+re-checked by hand on 1 December 2026 and all five answer 404. The committed
+report still records them, so they are not new rot and do not fail the gate.
+
 ## Testing
 
 `.github/workflows/ci.yml` runs the build, the drift check, 46 tests and the
