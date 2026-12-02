@@ -1,0 +1,12 @@
+# GitHub Pages builds this repository with Jekyll. This file exists only to keep
+# maintainer notes out of the published site; Jekyll's own default exclusions
+# are repeated because setting exclude replaces them.
+exclude:
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
