@@ -1,16 +1,16 @@
 {
-  "total": 758,
+  "total": 762,
   "by_type": {
     "book": 71,
-    "grey_literature": 385,
+    "grey_literature": 389,
     "paper": 302
   },
   "by_topic": {
-    "Agriculture & Food Systems": 38,
-    "Climate & Environment": 49,
+    "Agriculture & Food Systems": 39,
+    "Climate & Environment": 50,
     "Conflict & Humanitarian": 31,
-    "Data & Technology": 49,
-    "Development Economics": 55,
+    "Data & Technology": 50,
+    "Development Economics": 56,
     "Disability & Inclusion": 31,
     "Education": 34,
     "Energy & Just Transition": 20,
@@ -28,8 +28,8 @@
   },
   "by_access": {
     "check_access": 245,
-    "free_to_read": 130,
-    "open_access": 383
+    "free_to_read": 131,
+    "open_access": 386
   },
   "topic_count": 19,
   "year_min": 1965,

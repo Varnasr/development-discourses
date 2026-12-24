@@ -970,5 +970,23 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "Human Development Report 2026: Thriving Together",
+    "authors": "UNDP",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Development Economics",
+    "url": "https://hdr.undp.org/content/human-development-report-2026",
+    "description": "The 2026 Human Development Report, subtitled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, argues that human development and a healthy planet have to advance together. It examines how countries can raise human development while easing planetary pressures, drawing on the Human Development Index and its companion measures of inequality, gender gaps and poverty.",
+    "access_observed": "open_access",
+    "id": "human-development-report-2026-thriving-together",
+    "access_type": "open_access",
+    "tags": [
+      "development-economics",
+      "gender",
+      "inequality",
+      "poverty"
+    ]
   }
 ]
