@@ -24,6 +24,23 @@
       ]
     },
     {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=world-development-report-2026-the-promise-of-artificial-intelligence",
+      "url": "https://devdiscourses.impactmojo.in/resource/world-development-report-2026-the-promise-of-artificial-intelligence.html",
+      "external_url": "https://www.worldbank.org/en/publication/wdr2026",
+      "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+      "content_text": "The World Bank's flagship report on how artificial intelligence, as a general-purpose technology, is reshaping development. It offers an adopt, adapt and advance framework for how lower- and middle-income countries can capture AI's benefits for productivity and public services while managing the risks to jobs, equity and dependence on a few suppliers.",
+      "authors": [
+        {
+          "name": "World Bank"
+        }
+      ],
+      "tags": [
+        "Data & Technology",
+        "AI",
+        "data-technology"
+      ]
+    },
+    {
       "id": "https://devdiscourses.impactmojo.in/resource.html?id=women-in-the-platform-economy-descriptive-evidence-from-drivers-in-india-and",
       "url": "https://devdiscourses.impactmojo.in/resource/women-in-the-platform-economy-descriptive-evidence-from-drivers-in-india-and.html",
       "external_url": "https://www.nber.org/papers/w35467",
@@ -57,6 +74,24 @@
         "Pakistan",
         "education",
         "machine-learning"
+      ]
+    },
+    {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=the-state-of-food-security-and-nutrition-in-the-world-2026",
+      "url": "https://devdiscourses.impactmojo.in/resource/the-state-of-food-security-and-nutrition-in-the-world-2026.html",
+      "external_url": "https://www.fao.org/publications/sofi/2026/en/",
+      "title": "The State of Food Security and Nutrition in the World 2026",
+      "content_text": "The 2026 edition of the five-agency UN flagship on global food security and nutrition, subtitled Understanding and addressing the high cost of a healthy diet. It estimates that about 645 million people faced hunger in 2025, a modest decline from the year before, while the high cost of a healthy diet continued to put adequate nutrition out of reach for billions of people.",
+      "authors": [
+        {
+          "name": "FAO, IFAD, UNICEF, WFP, WHO"
+        }
+      ],
+      "tags": [
+        "Agriculture & Food Systems",
+        "agriculture-food-systems",
+        "food-security",
+        "nutrition"
       ]
     },
     {
@@ -223,6 +258,25 @@
       ]
     },
     {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=human-development-report-2026-thriving-together",
+      "url": "https://devdiscourses.impactmojo.in/resource/human-development-report-2026-thriving-together.html",
+      "external_url": "https://hdr.undp.org/content/human-development-report-2026",
+      "title": "Human Development Report 2026: Thriving Together",
+      "content_text": "The 2026 Human Development Report, subtitled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, argues that human development and a healthy planet have to advance together. It examines how countries can raise human development while easing planetary pressures, drawing on the Human Development Index and its companion measures of inequality, gender gaps and poverty.",
+      "authors": [
+        {
+          "name": "UNDP"
+        }
+      ],
+      "tags": [
+        "Development Economics",
+        "development-economics",
+        "gender",
+        "inequality",
+        "poverty"
+      ]
+    },
+    {
       "id": "https://devdiscourses.impactmojo.in/resource.html?id=household-preferences-for-womens-employment-a-field-experiment-in-bangladesh",
       "url": "https://devdiscourses.impactmojo.in/resource/household-preferences-for-womens-employment-a-field-experiment-in-bangladesh.html",
       "external_url": "https://www.nber.org/papers/w34969",
@@ -275,6 +329,23 @@
         "poverty",
         "research-methods",
         "survey-data"
+      ]
+    },
+    {
+      "id": "https://devdiscourses.impactmojo.in/resource.html?id=emissions-gap-report-2026-the-point-of-return",
+      "url": "https://devdiscourses.impactmojo.in/resource/emissions-gap-report-2026-the-point-of-return.html",
+      "external_url": "https://www.unep.org/en/publications/report/emissions-gap-report-2026",
+      "title": "Emissions Gap Report 2026: The Point of Return",
+      "content_text": "The seventeenth edition of UNEP's annual assessment of the gap between national climate pledges and the cuts needed under the Paris Agreement. It finds that exceeding 1.5 degrees Celsius has become unavoidable and sets out a lowest-possible-overshoot scenario, with peak warming held to about 1.7 to 1.8 degrees and a return to 1.5 degrees by 2100 through deep emission cuts and rising carbon dioxide removal.",
+      "authors": [
+        {
+          "name": "UN Environment Programme"
+        }
+      ],
+      "tags": [
+        "Climate & Environment",
+        "carbon-emissions",
+        "climate-environment"
       ]
     },
     {
@@ -836,87 +907,6 @@
         "Public Policy & Governance",
         "South-Asia",
         "public-policy-governance"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=socioeconomic-inequalities-in-access-to-maternal-healthcare-in-south-asian",
-      "url": "https://devdiscourses.impactmojo.in/resource/socioeconomic-inequalities-in-access-to-maternal-healthcare-in-south-asian.html",
-      "external_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0326130",
-      "title": "Socioeconomic Inequalities in Access to Maternal Healthcare in South-Asian Countries: A Systematic Review",
-      "content_text": "Systematic review of 55 studies from India, Nepal, Bangladesh, Afghanistan, and Pakistan showing that maternal healthcare access is linked to economic status, education, and women's autonomy in patriarchal family structures.",
-      "authors": [
-        {
-          "name": "Parveen Ali, Rubab Zahra, Shehla Naeem, Sana Waqas"
-        }
-      ],
-      "tags": [
-        "Public Health",
-        "Afghanistan",
-        "Bangladesh",
-        "India",
-        "Nepal",
-        "Pakistan",
-        "education",
-        "maternal-health",
-        "public-health",
-        "systematic-review"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=scalable-targeting-of-social-protection-when-do-algorithms-out-perform-surveys",
-      "url": "https://devdiscourses.impactmojo.in/resource/scalable-targeting-of-social-protection-when-do-algorithms-out-perform-surveys.html",
-      "external_url": "https://www.nber.org/papers/w33919",
-      "title": "Scalable Targeting of Social Protection: When Do Algorithms Out-Perform Surveys and Community Knowledge?",
-      "content_text": "Compares proxy means-testing, community nominations and a machine learning approach based on mobile phone records as ways to identify poor households for transfers in Bangladesh. Proxy means-testing is the most accurate, but algorithmic targeting becomes more cost-effective for national-scale programs in which large numbers of households must be screened.",
-      "authors": [
-        {
-          "name": "Emily Aiken, Anik Ashraf, Joshua Blumenstock, Raymond Guiteras, Ahmed Mushfiq Mobarak"
-        }
-      ],
-      "tags": [
-        "Social Protection",
-        "Bangladesh",
-        "machine-learning",
-        "mobile-technology",
-        "social-protection",
-        "survey-data"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=reclaiming-momentum-towards-prosperity-pakistans-poverty-equity-and-resilience",
-      "url": "https://devdiscourses.impactmojo.in/resource/reclaiming-momentum-towards-prosperity-pakistans-poverty-equity-and-resilience.html",
-      "external_url": "https://openknowledge.worldbank.org/handle/10986/43722",
-      "title": "Reclaiming Momentum Towards Prosperity: Pakistan's Poverty, Equity, and Resilience Assessment",
-      "content_text": "A World Bank poverty assessment for Pakistan. It reports that poverty fell from 64.3 percent in 2001 to 21.9 percent in 2018 and is projected to have risen to 25.3 percent by 2023/24 after COVID-19, economic instability, floods and high inflation. It calls for policy reforms to address structural imbalances.",
-      "authors": [
-        {
-          "name": "World Bank"
-        }
-      ],
-      "tags": [
-        "Development Economics",
-        "Pakistan",
-        "development-economics",
-        "poverty"
-      ]
-    },
-    {
-      "id": "https://devdiscourses.impactmojo.in/resource.html?id=progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
-      "url": "https://devdiscourses.impactmojo.in/resource/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025.html",
-      "external_url": "https://www.unwomen.org/en/digital-library/publications/2025/09/progress-on-the-sustainable-development-goals-the-gender-snapshot-2025",
-      "title": "Progress on the Sustainable Development Goals: The Gender Snapshot 2025",
-      "content_text": "The annual UN Women and UN DESA assessment of where the world stands on gender equality across the Sustainable Development Goals. It tracks SDG 5 and the gender dimensions of poverty, education, work, climate and representation, and the pace of change needed to close the gaps by 2030.",
-      "authors": [
-        {
-          "name": "UN Women, UN DESA"
-        }
-      ],
-      "tags": [
-        "Gender & Social Inclusion",
-        "education",
-        "gender",
-        "gender-social-inclusion",
-        "poverty"
       ]
     }
   ]

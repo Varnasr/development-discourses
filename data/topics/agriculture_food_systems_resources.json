@@ -674,5 +674,22 @@
     "tags": [
       "agriculture-food-systems"
     ]
+  },
+  {
+    "title": "The State of Food Security and Nutrition in the World 2026",
+    "authors": "FAO, IFAD, UNICEF, WFP, WHO",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fao.org/publications/sofi/2026/en/",
+    "description": "The 2026 edition of the five-agency UN flagship on global food security and nutrition, subtitled Understanding and addressing the high cost of a healthy diet. It estimates that about 645 million people faced hunger in 2025, a modest decline from the year before, while the high cost of a healthy diet continued to put adequate nutrition out of reach for billions of people.",
+    "access_observed": "open_access",
+    "id": "the-state-of-food-security-and-nutrition-in-the-world-2026",
+    "access_type": "open_access",
+    "tags": [
+      "agriculture-food-systems",
+      "food-security",
+      "nutrition"
+    ]
   }
 ]

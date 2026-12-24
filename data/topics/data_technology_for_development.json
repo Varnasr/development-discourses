@@ -852,5 +852,21 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21"
+  },
+  {
+    "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+    "authors": "World Bank",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Data & Technology",
+    "url": "https://www.worldbank.org/en/publication/wdr2026",
+    "description": "The World Bank's flagship report on how artificial intelligence, as a general-purpose technology, is reshaping development. It offers an adopt, adapt and advance framework for how lower- and middle-income countries can capture AI's benefits for productivity and public services while managing the risks to jobs, equity and dependence on a few suppliers.",
+    "access_observed": "open_access",
+    "id": "world-development-report-2026-the-promise-of-artificial-intelligence",
+    "access_type": "open_access",
+    "tags": [
+      "AI",
+      "data-technology"
+    ]
   }
 ]

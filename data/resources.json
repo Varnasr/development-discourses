@@ -793,6 +793,26 @@
     ]
   },
   {
+    "title": "The State of Food Security and Nutrition in the World 2026",
+    "authors": "FAO, IFAD, UNICEF, WFP, WHO",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Agriculture & Food Systems",
+    "url": "https://www.fao.org/publications/sofi/2026/en/",
+    "description": "The 2026 edition of the five-agency UN flagship on global food security and nutrition, subtitled Understanding and addressing the high cost of a healthy diet. It estimates that about 645 million people faced hunger in 2025, a modest decline from the year before, while the high cost of a healthy diet continued to put adequate nutrition out of reach for billions of people.",
+    "access_observed": "open_access",
+    "id": "the-state-of-food-security-and-nutrition-in-the-world-2026",
+    "access_type": "open_access",
+    "tags": [
+      "agriculture-food-systems",
+      "food-security",
+      "nutrition"
+    ],
+    "topics": [
+      "Agriculture & Food Systems"
+    ]
+  },
+  {
     "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
     "authors": "Hans-Otto Pörtner, Debra C. Roberts, Melinda Tignor, Elvira S. Poloczanska, et al. (eds.)",
     "year": 2022,
@@ -1795,6 +1815,25 @@
     "id": "emissions-gap-report-2025-off-target",
     "access_type": "free_to_read",
     "tags": [
+      "climate-environment"
+    ],
+    "topics": [
+      "Climate & Environment"
+    ]
+  },
+  {
+    "title": "Emissions Gap Report 2026: The Point of Return",
+    "authors": "UN Environment Programme",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Climate & Environment",
+    "url": "https://www.unep.org/en/publications/report/emissions-gap-report-2026",
+    "description": "The seventeenth edition of UNEP's annual assessment of the gap between national climate pledges and the cuts needed under the Paris Agreement. It finds that exceeding 1.5 degrees Celsius has become unavoidable and sets out a lowest-possible-overshoot scenario, with peak warming held to about 1.7 to 1.8 degrees and a return to 1.5 degrees by 2100 through deep emission cuts and rising carbon dioxide removal.",
+    "access_observed": "free_to_read",
+    "id": "emissions-gap-report-2026-the-point-of-return",
+    "access_type": "free_to_read",
+    "tags": [
+      "carbon-emissions",
       "climate-environment"
     ],
     "topics": [
@@ -3455,6 +3494,25 @@
     ]
   },
   {
+    "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+    "authors": "World Bank",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Data & Technology",
+    "url": "https://www.worldbank.org/en/publication/wdr2026",
+    "description": "The World Bank's flagship report on how artificial intelligence, as a general-purpose technology, is reshaping development. It offers an adopt, adapt and advance framework for how lower- and middle-income countries can capture AI's benefits for productivity and public services while managing the risks to jobs, equity and dependence on a few suppliers.",
+    "access_observed": "open_access",
+    "id": "world-development-report-2026-the-promise-of-artificial-intelligence",
+    "access_type": "open_access",
+    "tags": [
+      "AI",
+      "data-technology"
+    ],
+    "topics": [
+      "Data & Technology"
+    ]
+  },
+  {
     "title": "Hunger and Public Action",
     "authors": "Jean Dreze, Amartya Sen",
     "year": 1989,
@@ -4598,6 +4656,27 @@
     ],
     "link_status": "ok",
     "link_checked": "2026-11-21",
+    "topics": [
+      "Development Economics"
+    ]
+  },
+  {
+    "title": "Human Development Report 2026: Thriving Together",
+    "authors": "UNDP",
+    "year": 2026,
+    "type": "grey_literature",
+    "topic": "Development Economics",
+    "url": "https://hdr.undp.org/content/human-development-report-2026",
+    "description": "The 2026 Human Development Report, subtitled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, argues that human development and a healthy planet have to advance together. It examines how countries can raise human development while easing planetary pressures, drawing on the Human Development Index and its companion measures of inequality, gender gaps and poverty.",
+    "access_observed": "open_access",
+    "id": "human-development-report-2026-thriving-together",
+    "access_type": "open_access",
+    "tags": [
+      "development-economics",
+      "gender",
+      "inequality",
+      "poverty"
+    ],
     "topics": [
       "Development Economics"
     ]
