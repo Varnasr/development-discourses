@@ -241,7 +241,7 @@ def render_page(r: dict, base_url: str, template: str | None = None,
     head = (
         f'<link rel="canonical" href="{esc(url)}">\n'
         f'    <meta property="og:type" content="article">\n'
-        f'    <meta property="og:site_name" content="ImpactMojo">\n'
+        f'    <meta property="og:site_name" content="Development Discourses">\n'
         f'    <meta property="og:title" content="{esc(r["title"])}">\n'
         f'    <meta property="og:description" content="{esc(desc)}">\n'
         f'    <meta property="og:url" content="{esc(url)}">\n'

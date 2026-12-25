@@ -25,7 +25,7 @@
  * the new markup would render an unstyled page.
  */
 
-const CACHE_VERSION = 'dd-v12';
+const CACHE_VERSION = 'dd-v13';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = CACHE_VERSION + '-data';
 
