@@ -25,9 +25,10 @@
  * the new markup would render an unstyled page.
  * v14 (2026-12-25): the ImpactMojo top bar, its icon and its fonts, in site-chrome/.
  * js/theme.js and js/dyslexia-font.js are gone, because the bar does both jobs.
+ * v17 (2026-12-25): the ImpactMojo menu names the brochure, the roadmap and two more sites.
  */
 
-const CACHE_VERSION = 'dd-v16';
+const CACHE_VERSION = 'dd-v17';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = CACHE_VERSION + '-data';
 
