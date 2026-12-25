@@ -11,9 +11,9 @@
 
 /* ---------- Canonical brand tokens (light) ---------- */
 :root {
-  --imx-accent:        #235789;
-  --imx-accent-hover:  #16416b;
-  --imx-accent-light:  #e9f1f9;
+  --imx-accent:        #075985;
+  --imx-accent-hover:  #0c4a6e;
+  --imx-accent-light:  #f2efe6;
   --imx-accent-2:      #2a9d8f;              /* teal secondary */
   --imx-brand-grad:    linear-gradient(135deg, #235789 0%, #2a7ab0 55%, #2a9d8f 130%);
   --imx-ring:          0 0 0 3px rgba(35,87,137,0.18);
@@ -32,9 +32,9 @@
 
 /* ---------- Canonical brand tokens (dark) ---------- */
 [data-theme="dark"] {
-  --imx-accent:        #6cb2ff;
-  --imx-accent-hover:  #93c6ff;
-  --imx-accent-light:  #16283c;
+  --imx-accent:        #38a9e4;
+  --imx-accent-hover:  #7cc7ee;
+  --imx-accent-light:  #1a1e24;
   --imx-accent-2:      #4fd1c5;
   --imx-brand-grad:    linear-gradient(135deg, #1b3b5c 0%, #23557f 55%, #1f5e57 130%);
   --imx-ring:          0 0 0 3px rgba(108,178,255,0.22);

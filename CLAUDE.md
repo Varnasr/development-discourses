@@ -178,12 +178,8 @@ canonicals, the sitemap and the feed did not change.
   keywords, the map, and Details, Related and Recently viewed as ruled
   sections. Details shows Journal and Licence where the record has them;
   `LICENCE_LABEL` is written in both `resource_pages.py` and `js/resource.js`.
-- **Theme.** One cycling button, `#themeToggle`, run by `js/theme.js` on every
-  page: device setting, light, dark. Same key as before, `imx_theme` (no entry
-  means device setting). The inline script in each `<head>` sets `data-theme`
-  and `data-theme-pref` before first paint, and the button's icon is chosen in
-  CSS from `data-theme-pref`, so neither flashes. The reading-font button sits
-  beside it through `data-dyslexia-slot`, at the same 40px.
+- **Theme and reading font.** The ImpactMojo bar owns both since 25 December 2026
+  (next section). The key is still `imx_theme`.
 - **Footer.** The kit paints a dark band with literal colours. `style.css`
   overrides it into the page's own inks, which the contrast check can measure.
 
@@ -215,6 +211,18 @@ Traps met on the way:
   recorded below cannot recur.
 - **Separators are text to a contrast audit.** The `/` in the breadcrumb was
   set in the border colour at 1.58:1. It is `--color-text-muted` now.
+
+## The top bar and the look come from ImpactMojo
+
+Since 25 December 2026 every page opens with the ImpactMojo top bar, in
+`<div class="im-bar-slot" data-im-bar data-theme-key="imx_theme" data-font-key="reading-font">`.
+`site-chrome/` is a copy of the bar, its fonts and the site icons. Edit the
+originals in the ImpactMojo repository, run `python3 scripts/sync-guest-chrome.py`
+there, commit the result here and bump `CACHE_VERSION` in `service-worker.js`.
+`js/theme.js`, `js/dyslexia-font.js` and `fonts/` are gone: the bar does their work.
+The library's own header sits under the bar, and the colours in `css/style.css`
+repeat `css/data-site.css` there, so the data sites and libraries look alike.
+`tests/test_site_bar.py` fails if a page loses the bar or names a missing file.
 
 ## The first screen carried no library
 

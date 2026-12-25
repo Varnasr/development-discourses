@@ -13,7 +13,6 @@
         var dark = pref === 'dark' || (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
         var root = document.documentElement;
         root.setAttribute('data-theme', dark ? 'dark' : 'light');
-        root.setAttribute('data-theme-pref', pref);
       })();
     </script>
     <meta name="description" content="Systematic review of handwashing promotion interventions before and during COVID-19, examining which behaviour change techniques are most effective at…">
@@ -21,8 +20,8 @@
     <!-- PWA -->
     <link rel="manifest" href="../manifest.webmanifest">
     <meta name="theme-color" content="#2563eb">
-    <link rel="icon" href="../icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="../icon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="../site-chrome/favicon.png">
+    <link rel="apple-touch-icon" href="../site-chrome/logo.png">
     <link rel="search" type="application/opensearchdescription+xml" title="Dev Discourses" href="../opensearch.xml">
 
     <link rel="canonical" href="https://devdiscourses.impactmojo.in/resource/effectiveness-of-interventions-to-promote-handwashing-and-other-health.html">
@@ -39,14 +38,14 @@
 
     <link rel="stylesheet" href="../css/impactmojo-kit.css">
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../site-chrome/site-chrome.css">
+    <script src="../site-chrome/site-chrome.js" defer></script>
 </head>
 <body data-root="../" data-resource-id="effectiveness-of-interventions-to-promote-handwashing-and-other-health" data-static="1">
+    <div class="im-bar-slot" data-im-bar data-theme-key="imx_theme" data-font-key="reading-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
     <div id="reading-progress" class="reading-progress" aria-hidden="true"><span></span></div>
 
-    <header class="site-header imx-topbar">
+    <header class="site-header">
         <div class="container header-row">
             <a href="../index.html" class="imx-lockup" aria-label="Development Discourses, an ImpactMojo library">
                 <span class="imx-brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
@@ -55,24 +54,11 @@
                     <span class="imx-lockup-sub">An ImpactMojo library</span>
                 </span>
             </a>
-            <div class="header-actions">
-                <nav class="imx-eco-nav" aria-label="ImpactMojo libraries">
-                    <a class="imx-eco-link" href="https://varnasr.github.io/dev-case-studies/">Case Studies</a>
-                    <a class="imx-eco-link current" href="../index.html">Discourses</a>
-                    <a class="imx-eco-link" href="https://impactlex.netlify.app/" target="_blank" rel="noopener">ImpactLex</a>
-                </nav>
-                <div class="header-tools" data-dyslexia-slot>
-                    <button type="button" class="icon-btn" id="themeToggle" aria-label="Colour theme: Device setting. Switch to light" title="Colour theme: Device setting. Switch to light">
-                        <svg class="theme-toggle-icon" data-icon="system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                        <svg class="theme-toggle-icon" data-icon="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-                        <svg class="theme-toggle-icon" data-icon="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                        <span class="theme-toggle-text" aria-hidden="true">Device</span>
-                    </button>
-                </div>
-                <a class="icon-btn imx-home-btn" href="https://www.impactmojo.in" target="_blank" rel="noopener" aria-label="ImpactMojo home" title="ImpactMojo">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </a>
-            </div>
+            <nav class="library-nav" aria-label="ImpactMojo libraries">
+                <a href="../index.html">Discourses</a>
+                <a href="https://varnasr.github.io/dev-case-studies/">Case Studies</a>
+                <a href="https://www.impactmojo.in/impactlex/">ImpactLex</a>
+            </nav>
         </div>
     </header>
 
@@ -200,8 +186,8 @@
     <footer class="imx-footer" role="contentinfo">
     <div class="imx-footer-inner">
       <div class="imx-footer-brandrow">
-        <a class="imx-footer-brand" href="https://www.impactmojo.in" target="_blank" rel="noopener"><span class="imx-brand-mark"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>ImpactMojo</span></a>
-        <nav class="imx-footer-nav" aria-label="ImpactMojo libraries"><a href="https://varnasr.github.io/dev-case-studies/">Case Studies</a><a href="https://devdiscourses.impactmojo.in/" class="current">Discourses</a><a href="https://impactlex.netlify.app/">ImpactLex</a><a href="https://varnasr.github.io/PolicyDhara/">PolicyDhara</a></nav>
+        <a class="imx-footer-brand" href="https://www.impactmojo.in" target="_blank" rel="noopener"><span>ImpactMojo</span></a>
+        <nav class="imx-footer-nav" aria-label="ImpactMojo libraries"><a href="https://varnasr.github.io/dev-case-studies/">Case Studies</a><a href="https://devdiscourses.impactmojo.in/" class="current">Discourses</a><a href="https://www.impactmojo.in/impactlex/">ImpactLex</a><a href="https://policydhara.impactmojo.in/">PolicyDhara</a></nav>
       </div>
       <p class="imx-footer-tagline"><strong>Development Discourses</strong> is a curated library for development practitioners in South Asia. &copy; 2026 <a href="https://www.impactmojo.in" target="_blank" rel="noopener">ImpactMojo</a> · content CC BY-NC-SA 4.0 · <a href="https://github.com/Varnasr/development-discourses" target="_blank" rel="noopener">open source</a>.</p>
       <p class="imx-footer-tagline imx-footer-contact">Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20devdiscourses.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20devdiscourses.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
@@ -217,7 +203,5 @@
         });
       }
     </script>
-    <script src="../js/theme.js"></script>
-<script src="../js/dyslexia-font.js" data-accent="var(--color-accent)" defer></script>
 </body>
 </html>
