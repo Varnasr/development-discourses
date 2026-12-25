@@ -28,7 +28,7 @@
  * v17 (2026-12-25): the ImpactMojo menu names the brochure, the roadmap and two more sites.
  */
 
-const CACHE_VERSION = 'dd-v18';
+const CACHE_VERSION = 'dd-v19';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = CACHE_VERSION + '-data';
 
