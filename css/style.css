@@ -177,137 +177,111 @@ mark {
     color: var(--color-text-muted);
 }
 
-/* ===== Header ===== */
+/* ===== Header (shared ImpactMojo top bar, built from the kit) ===== */
 .site-header {
     border-bottom: var(--hairline);
     background: var(--color-bg);
 }
 
 .header-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    column-gap: 12px;
-    padding-top: 8px;
-    padding-bottom: 0;
-}
-
-.brand {
     display: flex;
-    align-items: baseline;
-    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 16px;
+    min-height: 60px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+/* Brand lockup: the shared gradient mark, then title and subtitle. */
+.imx-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     min-width: 0;
+    text-decoration: none;
 }
+.imx-lockup:hover { text-decoration: none; }
+.imx-lockup:hover .imx-lockup-title { color: var(--color-accent); }
 
-.brand-link {
-    display: none;
-    font-size: var(--step--2);
-    font-weight: 600;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
-    color: var(--color-text-muted);
-    white-space: nowrap;
-}
+.site-header .imx-brand-mark { width: 34px; height: 34px; border-radius: 9px; flex: none; }
+.site-header .imx-brand-mark svg { width: 19px; height: 19px; }
 
-.brand-separator { display: none; color: var(--color-text-muted); }
-
-.site-name {
+.imx-lockup-text { display: flex; flex-direction: column; min-width: 0; }
+.imx-lockup-title {
     font-family: var(--font-serif);
     font-size: 1.0625rem;
     font-weight: 700;
     letter-spacing: -0.01em;
+    line-height: 1.15;
     color: var(--color-text);
-    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.imx-lockup-sub {
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-top: 1px;
 }
 
-.site-name:hover, .brand-link:hover { color: var(--color-accent); text-decoration: none; }
+.header-actions { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.header-tools { display: inline-flex; align-items: center; gap: 10px; }
 
-.header-tools {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.theme-toggle {
+/* Round icon buttons: theme toggle, ImpactMojo, and the reading-font button
+   injected into the dyslexia slot. One shape so they line up. */
+.icon-btn, #dys-font-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    min-width: var(--control);
+    width: var(--control);
     height: var(--control);
-    padding: 0 10px;
-    background: transparent;
+    padding: 0;
+    background: var(--color-surface-hover);
     border: var(--hairline);
-    border-radius: var(--radius-sm);
+    border-radius: 999px;
     color: var(--color-text);
-    font-size: var(--step--1);
-    font-weight: 600;
+    cursor: pointer;
 }
-
-.theme-toggle:hover { border-color: var(--color-text); }
-.theme-toggle svg { width: 18px; height: 18px; flex: none; }
+.icon-btn:hover, #dys-font-btn:hover {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-on-accent);
+    text-decoration: none;
+}
+.icon-btn svg { width: 18px; height: 18px; flex: none; }
 .theme-toggle-icon { display: none; }
 [data-theme-pref="system"] .theme-toggle-icon[data-icon="system"],
 [data-theme-pref="light"] .theme-toggle-icon[data-icon="light"],
 [data-theme-pref="dark"] .theme-toggle-icon[data-icon="dark"] { display: block; }
 .theme-toggle-text { display: none; }
 
-#dys-font-btn { height: var(--control); }
-#dys-font-btn:hover { border-color: var(--color-text); }
-
-.header-nav {
-    grid-column: 1 / -1;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    column-gap: 18px;
-    min-width: 0;
-    margin-top: 4px;
+/* On narrow phones the ImpactMojo button (also in the footer) steps aside so
+   the full product name fits. */
+@media (max-width: 479px) {
+    .header-row { column-gap: 10px; }
+    .header-actions { gap: 8px; }
+    .imx-lockup { gap: 8px; }
+    .site-header .imx-brand-mark { width: 30px; height: 30px; }
+    .site-header .imx-brand-mark svg { width: 17px; height: 17px; }
+    .imx-lockup-title { font-size: 1rem; }
+    .imx-home-btn { display: none; }
 }
 
-.nav-link {
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    font-size: var(--step--1);
-    font-weight: 500;
-    color: var(--color-text-secondary);
-    border-bottom: 2px solid transparent;
-    white-space: nowrap;
-}
-
-.nav-link:hover { color: var(--color-text); text-decoration: none; border-bottom-color: var(--color-border); }
-.nav-link[aria-current="page"] { color: var(--color-text); border-bottom-color: var(--color-text); }
-.nav-eco { display: none; }
-
-@media (min-width: 480px) {
-    .theme-toggle-text { display: inline; }
+@media (max-width: 360px) {
+    .imx-lockup-title { font-size: 0.875rem; }
+    .imx-lockup-sub { font-size: 0.58rem; letter-spacing: 0.05em; }
 }
 
 @media (min-width: 720px) {
     :root { --gutter: 32px; }
-    .brand-link, .brand-separator { display: inline; }
-    .nav-eco { display: inline-flex; }
-    .nav-eco-first { margin-left: 6px; padding-left: 18px; position: relative; }
-    .nav-eco-first::before {
-        content: "";
-        position: absolute;
-        left: 0; top: 10px; bottom: 10px;
-        border-left: var(--hairline);
-    }
 }
 
 @media (min-width: 1024px) {
-    .header-row {
-        grid-template-columns: auto minmax(0, 1fr) auto;
-        column-gap: 32px;
-        padding-top: 0;
-        min-height: 60px;
-    }
-    .header-nav { grid-column: auto; order: 2; justify-content: flex-end; margin-top: 0; align-self: stretch; }
-    .nav-link { min-height: 60px; }
-    .header-tools { order: 3; }
-    .site-name { font-size: 1.1875rem; }
+    .imx-lockup-title { font-size: 1.1875rem; }
 }
 
 /* ===== Masthead (index) ===== */

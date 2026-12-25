@@ -46,28 +46,33 @@
 <body data-root="../" data-resource-id="the-false-optimism-of-electrification-why-universal-electricity-access-has-not" data-static="1">
     <div id="reading-progress" class="reading-progress" aria-hidden="true"><span></span></div>
 
-    <header class="site-header">
+    <header class="site-header imx-topbar">
         <div class="container header-row">
-            <div class="brand">
-                <a href="https://www.impactmojo.in" class="brand-link" target="_blank" rel="noopener">ImpactMojo</a>
-                <span class="brand-separator" aria-hidden="true">/</span>
-                <a href="../index.html" class="site-name">Development Discourses</a>
+            <a href="../index.html" class="imx-lockup" aria-label="Development Discourses, an ImpactMojo library">
+                <span class="imx-brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                <span class="imx-lockup-text">
+                    <span class="imx-lockup-title">Development Discourses</span>
+                    <span class="imx-lockup-sub">An ImpactMojo library</span>
+                </span>
+            </a>
+            <div class="header-actions">
+                <nav class="imx-eco-nav" aria-label="ImpactMojo libraries">
+                    <a class="imx-eco-link" href="https://varnasr.github.io/dev-case-studies/">Case Studies</a>
+                    <a class="imx-eco-link current" href="../index.html">Discourses</a>
+                    <a class="imx-eco-link" href="https://impactlex.netlify.app/" target="_blank" rel="noopener">ImpactLex</a>
+                </nav>
+                <div class="header-tools" data-dyslexia-slot>
+                    <button type="button" class="icon-btn" id="themeToggle" aria-label="Colour theme: Device setting. Switch to light" title="Colour theme: Device setting. Switch to light">
+                        <svg class="theme-toggle-icon" data-icon="system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <svg class="theme-toggle-icon" data-icon="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                        <svg class="theme-toggle-icon" data-icon="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span class="theme-toggle-text" aria-hidden="true">Device</span>
+                    </button>
+                </div>
+                <a class="icon-btn imx-home-btn" href="https://www.impactmojo.in" target="_blank" rel="noopener" aria-label="ImpactMojo home" title="ImpactMojo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
             </div>
-            <div class="header-tools" data-dyslexia-slot>
-                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Colour theme: Device setting. Switch to light" title="Colour theme: Device setting. Switch to light">
-                    <svg class="theme-toggle-icon" data-icon="system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                    <svg class="theme-toggle-icon" data-icon="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-                    <svg class="theme-toggle-icon" data-icon="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                    <span class="theme-toggle-text" aria-hidden="true">Device</span>
-                </button>
-            </div>
-            <nav class="header-nav" aria-label="Site">
-                <a href="../index.html" class="nav-link">Library</a>
-                <a href="../index.html#about" class="nav-link">About</a>
-                <a href="https://varnasr.github.io/dev-case-studies/" class="nav-link nav-eco-first">Case Studies</a>
-                <a href="https://www.impactmojo.in/impactlex/" class="nav-link" target="_blank" rel="noopener">ImpactLex</a>
-                <a href="https://www.impactmojo.in" class="nav-link nav-eco" target="_blank" rel="noopener">ImpactMojo &nearr;</a>
-            </nav>
         </div>
     </header>
 
