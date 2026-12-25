@@ -63,8 +63,8 @@ SURFACE = {
 # 7.51:1 in the light theme and **2.22:1** in the dark, where the kit aliases
 # the accent to #6cb2ff. axe over the built pages is what found it.
 FILLS = [
-    ("--color-on-accent", "--color-accent", "filled pills, Read at Source, the active citation tab"),
-    ("--color-on-accent", "--color-accent-hover", "the same controls on hover"),
+    ("--color-on-fill", "--color-fill", "filled pills, Read at Source, the active citation tab"),
+    ("--color-on-fill", "--color-fill-hover", "the same controls on hover"),
 ]
 
 # Pairs that are never put together, each with a reason. A stale exemption

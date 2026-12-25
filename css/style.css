@@ -9,15 +9,21 @@
    carries text belongs in a token and not in a rule.
    ========================================================================== */
 
+/* The fonts are in site-chrome/, copied from ImpactMojo with the bar, which
+   declares Inter. The -ext files hold the accented letters in authors' names. */
+@font-face { font-family: 'Source Serif 4'; font-weight: 200 900; font-display: swap; src: url('../site-chrome/fonts/source-serif-4-var-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Source Serif 4'; font-weight: 200 900; font-display: swap; src: url('../site-chrome/fonts/source-serif-4-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 300 900; font-display: swap; src: url('../site-chrome/fonts/inter-var-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
 :root {
     --color-bg: #fbfaf6;
-    --color-surface: #ffffff;
-    --color-surface-hover: #f3f0e8;
-    --color-border: #cfc9bb;
-    --color-border-light: #e4dfd3;
-    --color-text: #1b1a17;
-    --color-text-secondary: #47443d;
-    --color-text-muted: #625e55;
+    --color-surface: #fbfaf6;
+    --color-surface-hover: #f2efe6;
+    --color-border: #d8d3c5;
+    --color-border-light: #e6e2d6;
+    --color-text: #16181b;
+    --color-text-secondary: #40454d;
+    --color-text-muted: #5b616b;
     /* Brand values come from the vendored kit, css/impactmojo-kit.css. */
     --color-accent: var(--imx-accent);
     --color-accent-hover: var(--imx-accent-hover);
@@ -25,7 +31,7 @@
     --color-paper: #6d28d9;
     --color-book: #046c4e;
     --color-grey: #8f4e04;
-    --color-tag-bg: #f1eee6;
+    --color-tag-bg: #f2efe6;
     --color-tag-text: #3b3a35;
     /* Badge fills are tokens so that both themes can be measured. */
     --badge-paper-bg: #f3f0ff;
@@ -34,7 +40,11 @@
     --badge-free-bg:  #e9f1f9;
     --badge-bad-bg:   #fdecea;
     --color-bad:      #a61b12;
-    --color-on-accent: #ffffff; /* see FILLS in check_contrast.py */
+    /* A filled control is always the fill under its own ink; the accent is for
+       links. See FILLS in check_contrast.py. */
+    --color-fill: #16181b;
+    --color-fill-hover: #40454d;
+    --color-on-fill: #fbfaf6;
 
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
@@ -50,30 +60,25 @@
     --step-4: 2.25rem;
     --step-5: 2.875rem;
 
-    --radius-sm: 2px;
-    --radius-md: 2px;
-    --radius-lg: 2px;
+    --radius-sm: 0;
+    --radius-md: 0;
+    --radius-lg: 0;
     --rule: 2px solid var(--color-text);
     --hairline: 1px solid var(--color-border);
-    --max-width: 1200px;
+    --max-width: 1288px;
     --gutter: 20px;
     --control: 40px;
-
-    /* The reading-font button sits beside the theme button at the same size. */
-    --dys-min-size: var(--control);
-    --dys-idle-border: var(--color-border);
-    --dys-radius: 2px;
 }
 
 [data-theme="dark"] {
-    --color-bg:              #111417;
-    --color-surface:         #181c20;
-    --color-surface-hover:   #1f2429;
-    --color-border:          #3d434b;
-    --color-border-light:    #282d33;
-    --color-text:            #ebe8e1;
-    --color-text-secondary:  #bcb8af;
-    --color-text-muted:      #9a968d;
+    --color-bg:              #111418;
+    --color-surface:         #111418;
+    --color-surface-hover:   #1a1e24;
+    --color-border:          #2e343c;
+    --color-border-light:    #242930;
+    --color-text:            #eceae3;
+    --color-text-secondary:  #c3c5c9;
+    --color-text-muted:      #a0a5ad;
     --color-accent:          var(--imx-accent);
     --color-accent-hover:    var(--imx-accent-hover);
     --color-accent-light:    var(--imx-accent-light);
@@ -88,7 +93,9 @@
     --badge-free-bg:         #12283f;
     --badge-bad-bg:          #3a1512;
     --color-bad:             #fca5a5;
-    --color-on-accent:       #0f1419;
+    --color-fill:            #eceae3;
+    --color-fill-hover:      #c3c5c9;
+    --color-on-fill:         #111418;
 }
 
 /* ===== Reset and base ===== */
@@ -143,7 +150,7 @@ button { cursor: pointer; }
     outline-offset: 2px;
 }
 
-h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; }
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
 
 .visually-hidden {
     position: absolute;
@@ -177,7 +184,10 @@ mark {
     color: var(--color-text-muted);
 }
 
-/* ===== Header (shared ImpactMojo top bar, built from the kit) ===== */
+/* ===== Header =====
+   The ImpactMojo bar (site-chrome/) is first and scrolls away. This one holds
+   the library's name and its sister libraries, and is set like the header of
+   the other ImpactMojo sites: 60px, a dark square mark, a serif title. */
 .site-header {
     border-bottom: var(--hairline);
     background: var(--color-bg);
@@ -185,15 +195,12 @@ mark {
 
 .header-row {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
-    column-gap: 16px;
-    min-height: 60px;
-    padding-top: 8px;
-    padding-bottom: 8px;
+    gap: 16px;
+    height: 60px;
 }
 
-/* Brand lockup: the shared gradient mark, then title and subtitle. */
 .imx-lockup {
     display: inline-flex;
     align-items: center;
@@ -202,86 +209,53 @@ mark {
     text-decoration: none;
 }
 .imx-lockup:hover { text-decoration: none; }
-.imx-lockup:hover .imx-lockup-title { color: var(--color-accent); }
 
-.site-header .imx-brand-mark { width: 34px; height: 34px; border-radius: 9px; flex: none; }
-.site-header .imx-brand-mark svg { width: 19px; height: 19px; }
+.site-header .imx-brand-mark {
+    width: 32px; height: 32px; flex: none;
+    border-radius: 0; box-shadow: none;
+    background: var(--color-fill); color: var(--color-on-fill);
+}
+.site-header .imx-brand-mark svg { width: 19px; height: 19px; stroke: currentColor; }
 
-.imx-lockup-text { display: flex; flex-direction: column; min-width: 0; }
+.imx-lockup-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; }
 .imx-lockup-title {
     font-family: var(--font-serif);
-    font-size: 1.0625rem;
+    font-size: 1.08rem;
     font-weight: 700;
-    letter-spacing: -0.01em;
-    line-height: 1.15;
+    letter-spacing: -0.02em;
     color: var(--color-text);
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 .imx-lockup-sub {
-    font-size: 0.66rem;
+    font-size: 0.6rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-text-muted);
-    margin-top: 1px;
+    margin-top: 3px;
 }
 
-.header-actions { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.header-tools { display: inline-flex; align-items: center; gap: 10px; }
-
-/* Round icon buttons: theme toggle, ImpactMojo, and the reading-font button
-   injected into the dyslexia slot. One shape so they line up. */
-.icon-btn, #dys-font-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: var(--control);
-    height: var(--control);
-    padding: 0;
-    background: var(--color-surface-hover);
-    border: var(--hairline);
-    border-radius: 999px;
-    color: var(--color-text);
-    cursor: pointer;
+.library-nav { display: flex; align-items: stretch; gap: 2px; }
+.library-nav a {
+    position: relative;
+    display: flex; align-items: center;
+    padding: 0 12px;
+    font-size: 0.88rem; font-weight: 500;
+    color: var(--color-text-muted);
+    white-space: nowrap;
 }
-.icon-btn:hover, #dys-font-btn:hover {
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-    color: var(--color-on-accent);
-    text-decoration: none;
+.library-nav a:last-child { padding-right: 0; }
+.library-nav a:hover { color: var(--color-text); text-decoration: underline; text-underline-offset: 0.3em; }
+.library-nav a[aria-current] { color: var(--color-text); font-weight: 700; }
+.library-nav a[aria-current]::after {
+    content: ""; position: absolute; left: 12px; right: 12px; bottom: -1px;
+    height: 2px; background: var(--color-text);
 }
-.icon-btn svg { width: 18px; height: 18px; flex: none; }
-.theme-toggle-icon { display: none; }
-[data-theme-pref="system"] .theme-toggle-icon[data-icon="system"],
-[data-theme-pref="light"] .theme-toggle-icon[data-icon="light"],
-[data-theme-pref="dark"] .theme-toggle-icon[data-icon="dark"] { display: block; }
-.theme-toggle-text { display: none; }
-
-/* On narrow phones the ImpactMojo button (also in the footer) steps aside so
-   the full product name fits. */
-@media (max-width: 479px) {
-    .header-row { column-gap: 10px; }
-    .header-actions { gap: 8px; }
-    .imx-lockup { gap: 8px; }
-    .site-header .imx-brand-mark { width: 30px; height: 30px; }
-    .site-header .imx-brand-mark svg { width: 17px; height: 17px; }
-    .imx-lockup-title { font-size: 1rem; }
-    .imx-home-btn { display: none; }
-}
-
-@media (max-width: 360px) {
-    .imx-lockup-title { font-size: 0.875rem; }
-    .imx-lockup-sub { font-size: 0.58rem; letter-spacing: 0.05em; }
-}
+/* On a phone the libraries are in the footer and in the ImpactMojo menu. */
+@media (max-width: 760px) { .library-nav { display: none; } }
 
 @media (min-width: 720px) {
-    :root { --gutter: 32px; }
-}
-
-@media (min-width: 1024px) {
-    .imx-lockup-title { font-size: 1.1875rem; }
+    :root { --gutter: 24px; }
 }
 
 /* ===== Masthead (index) ===== */
@@ -294,7 +268,7 @@ mark {
 .masthead-title {
     font-family: var(--font-serif);
     font-size: clamp(1.4375rem, 1rem + 2.3vw, 2.5rem);
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.12;
     letter-spacing: -0.018em;
     max-width: 26ch;
@@ -343,7 +317,6 @@ mark {
     padding: 11px 14px;
     background: var(--color-surface-hover);
     border: var(--hairline);
-    border-left: 3px solid var(--color-accent);
     border-radius: var(--radius-sm);
 }
 .yearbox-text {
@@ -533,8 +506,8 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
     min-width: 20px;
     height: 20px;
     padding: 0 6px;
-    background: var(--color-accent);
-    color: var(--color-on-accent);
+    background: var(--color-fill);
+    color: var(--color-on-fill);
     font-size: var(--step--2);
     font-weight: 700;
     border-radius: 10px;
@@ -597,9 +570,9 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
 .pill:hover { border-color: var(--color-text); color: var(--color-text); }
 
 .pill.active {
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-    color: var(--color-on-accent);
+    background: var(--color-fill);
+    border-color: var(--color-fill);
+    color: var(--color-on-fill);
 }
 
 .pill-count {
@@ -807,7 +780,7 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
 .insight-bar.clickable:hover .insight-bar-label { color: var(--color-accent); text-decoration: underline; }
 .insight-bar-label { color: var(--color-text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .insight-bar-track { height: 8px; background: var(--color-border-light); }
-.insight-bar-fill { display: block; height: 100%; background: var(--color-accent); }
+.insight-bar-fill { display: block; height: 100%; background: var(--color-fill); }
 .insight-bar-value { text-align: right; font-variant-numeric: tabular-nums; color: var(--color-text-secondary); }
 .insight-note, .insight-loading { margin-top: 16px; font-size: var(--step--1); color: var(--color-text-muted); }
 
@@ -1090,7 +1063,7 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
 }
 
 .reading-progress.visible { opacity: 1; }
-.reading-progress > span { display: block; height: 100%; width: 0; background: var(--color-accent); }
+.reading-progress > span { display: block; height: 100%; width: 0; background: var(--color-fill); }
 
 .breadcrumb {
     display: flex;
@@ -1214,15 +1187,15 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
 
 .action-btn.action-primary {
     padding: 0 22px;
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-    color: var(--color-on-accent);
+    background: var(--color-fill);
+    border-color: var(--color-fill);
+    color: var(--color-on-fill);
 }
 
 .action-btn.action-primary:hover {
-    background: var(--color-accent-hover);
-    border-color: var(--color-accent-hover);
-    color: var(--color-on-accent);
+    background: var(--color-fill-hover);
+    border-color: var(--color-fill-hover);
+    color: var(--color-on-fill);
 }
 
 .link-note {
@@ -1511,5 +1484,5 @@ a.figure:hover .figure-label { color: var(--color-accent); text-decoration: unde
 }
 
 @media print {
-    .site-header, .rail, .results-tools, .back-to-top, .detail-actions, .litmap-section, .imx-footer { display: none !important; }
+    .im-bar-slot, .site-header, .rail, .results-tools, .back-to-top, .detail-actions, .litmap-section, .imx-footer { display: none !important; }
 }

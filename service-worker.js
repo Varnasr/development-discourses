@@ -23,9 +23,11 @@
  * v11 (2026-11-21): the redesign. index.html, resource.html, css/style.css and
  * all three scripts changed together, and js/theme.js is new. Old CSS under
  * the new markup would render an unstyled page.
+ * v14 (2026-12-25): the ImpactMojo top bar, its icon and its fonts, in site-chrome/.
+ * js/theme.js and js/dyslexia-font.js are gone, because the bar does both jobs.
  */
 
-const CACHE_VERSION = 'dd-v13';
+const CACHE_VERSION = 'dd-v14';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = CACHE_VERSION + '-data';
 
@@ -38,9 +40,13 @@ const SHELL_ASSETS = [
   './js/app.js',
   './js/resource.js',
   './js/litmap.js',
-  './js/theme.js',
-  './js/dyslexia-font.js',
-  './icon.svg',
+  './site-chrome/site-chrome.css',
+  './site-chrome/site-chrome.js',
+  './site-chrome/favicon.png',
+  './site-chrome/logo.png',
+  './site-chrome/fonts/inter-var.woff2',
+  './site-chrome/fonts/source-serif-4-var.woff2',
+  './site-chrome/fonts/amaranth-700.woff2',
   './manifest.webmanifest',
 ];
 
