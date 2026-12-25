@@ -27,7 +27,7 @@
  * js/theme.js and js/dyslexia-font.js are gone, because the bar does both jobs.
  */
 
-const CACHE_VERSION = 'dd-v15';
+const CACHE_VERSION = 'dd-v16';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const DATA_CACHE = CACHE_VERSION + '-data';
 
