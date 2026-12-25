@@ -94,6 +94,12 @@
                 <div class="masthead-text">
                     <h1 class="masthead-title" id="mastheadTitle">Research papers, books and grey literature for development practitioners in South Asia.</h1>
                     <p class="masthead-lede">A curated library. Each entry is labelled open access, free to read or check access.</p>
+                    <!-- Rotates to a different entry on every load; filled by js/app.js. -->
+                    <p class="featured" id="featured" hidden>
+                        <span class="featured-label">Featured</span>
+                        <a class="featured-link" id="featuredLink" href="#"></a>
+                        <span class="featured-meta" id="featuredMeta"></span>
+                    </p>
                 </div>
                 <!-- The figures are filled from data/stats.json by js/app.js. -->
                 <ul class="figures" id="figures" role="list" aria-label="The library in figures">
@@ -105,6 +111,19 @@
                 </ul>
             </div>
         </section>
+
+        <!-- Temporary 2026-in-review notice. To retire it, remove this <aside>,
+             the .yearbox block in css/style.css, and setupYearbox() in js/app.js. -->
+        <aside class="yearbox container" id="yearbox" aria-label="New in 2026">
+            <div class="yearbox-inner">
+                <p class="yearbox-text"><strong>New in 2026.</strong> Four flagship reports joined the library, all 2026 editions:
+                    <a href="resource/world-development-report-2026-the-promise-of-artificial-intelligence.html">World Development Report</a>,
+                    <a href="resource/emissions-gap-report-2026-the-point-of-return.html">Emissions Gap</a>,
+                    <a href="resource/the-state-of-food-security-and-nutrition-in-the-world-2026.html">Food Security and Nutrition</a> and
+                    <a href="resource/human-development-report-2026-thriving-together.html">Human Development</a>.</p>
+                <button type="button" class="yearbox-close" id="yearboxClose" aria-label="Dismiss this notice">&times;</button>
+            </div>
+        </aside>
 
         <div class="library container" id="library">
             <div class="search-box" role="search">
