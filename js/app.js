@@ -105,6 +105,43 @@
         applyFilters();
         bindEvents();
         setupInsights();
+        renderFeatured();
+        setupYearbox();
+    }
+
+    // ---- Featured entry (rotates on every load) ----
+    function renderFeatured() {
+        const wrap = document.getElementById('featured');
+        const link = document.getElementById('featuredLink');
+        const meta = document.getElementById('featuredMeta');
+        if (!wrap || !link || !meta || !allResources.length) return;
+        // Prefer entries that have their own page and a summary to show.
+        const pool = allResources.filter(r => r.id && r.description);
+        const list = pool.length ? pool : allResources;
+        const r = list[Math.floor(Math.random() * list.length)];
+        link.textContent = r.title;
+        link.href = r.id ? 'resource/' + encodeURIComponent(r.id) + '.html' : r.url;
+        if (!r.id) { link.target = '_blank'; link.rel = 'noopener'; }
+        const bits = [];
+        if (r.authors) bits.push(r.authors.split(/,\s*/)[0] + (r.authors.indexOf(',') > -1 ? ' et al.' : ''));
+        if (r.year) bits.push(String(r.year));
+        bits.push(accessLabelOf(r.access_type || 'check_access'));
+        meta.textContent = bits.join(' · ');
+        wrap.hidden = false;
+    }
+
+    // ---- 2026-in-review notice (temporary, dismissible per visitor) ----
+    function setupYearbox() {
+        const box = document.getElementById('yearbox');
+        const close = document.getElementById('yearboxClose');
+        if (!box || !close) return;
+        var dismissed = false;
+        try { dismissed = localStorage.getItem('imx_dd_yearbox') === 'dismissed'; } catch (e) {}
+        if (dismissed) { box.hidden = true; return; }
+        close.addEventListener('click', function () {
+            box.hidden = true;
+            try { localStorage.setItem('imx_dd_yearbox', 'dismissed'); } catch (e) {}
+        });
     }
 
     // ---- Insights dashboard ----

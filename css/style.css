@@ -308,6 +308,70 @@ mark {
     max-width: 46ch;
 }
 
+/* Featured entry: a single rotating line under the lede. */
+.featured {
+    margin-top: 14px;
+    font-size: var(--step--1);
+    line-height: 1.45;
+    color: var(--color-text-secondary);
+    max-width: 52ch;
+}
+.featured-label {
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-right: 8px;
+}
+.featured-link {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    color: var(--color-text);
+    border-bottom: 1px solid var(--color-border);
+}
+.featured-link:hover { color: var(--color-accent); border-bottom-color: var(--color-accent); text-decoration: none; }
+.featured-meta { color: var(--color-text-muted); white-space: nowrap; }
+.featured-meta::before { content: "  "; }
+
+/* 2026-in-review notice: a thin dismissible band above the library. */
+.yearbox { margin-top: 18px; }
+.yearbox-inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 14px;
+    background: var(--color-surface-hover);
+    border: var(--hairline);
+    border-left: 3px solid var(--color-accent);
+    border-radius: var(--radius-sm);
+}
+.yearbox-text {
+    margin: 0;
+    font-size: var(--step--1);
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+}
+.yearbox-text strong { color: var(--color-text); }
+.yearbox-text a { border-bottom: 1px solid var(--color-border); }
+.yearbox-text a:hover { border-bottom-color: var(--color-accent); text-decoration: none; }
+.yearbox-close {
+    flex: none;
+    width: 28px; height: 28px;
+    margin: -3px -4px 0 auto;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 1.25rem; line-height: 1;
+    background: transparent; border: none; border-radius: var(--radius-sm);
+    color: var(--color-text-muted); cursor: pointer;
+}
+.yearbox-close:hover { background: var(--color-bg); color: var(--color-text); }
+@media (max-width: 620px) {
+    .yearbox { margin-top: 14px; }
+    .yearbox-inner { padding: 9px 12px; }
+    .yearbox-text { font-size: var(--step--2); }
+    .featured { margin-top: 12px; }
+}
+
 .figures {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
